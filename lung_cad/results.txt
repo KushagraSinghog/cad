@@ -1,0 +1,43 @@
+###                                                                                 Run 1
+
+
+
+Epoch: [1/20]     training loss: 0.9952     training accuracy: 57.42%     validation loss: 0.9199     validation accuracy: 50.00%
+Epoch: [2/20]     training loss: 0.5962     training accuracy: 75.53%     validation loss: 0.8510     validation accuracy: 62.50%
+Epoch: [3/20]     training loss: 0.3871     training accuracy: 86.62%     validation loss: 0.7748     validation accuracy: 73.61%
+Epoch: [4/20]     training loss: 0.2650     training accuracy: 93.31%     validation loss: 0.6306     validation accuracy: 79.17%
+Epoch: [5/20]     training loss: 0.1717     training accuracy: 95.60%     validation loss: 0.6155     validation accuracy: 77.78%
+Epoch: [6/20]     training loss: 0.1221     training accuracy: 97.39%     validation loss: 0.4149     validation accuracy: 84.72%
+Epoch: [7/20]     training loss: 0.0791     training accuracy: 98.69%     validation loss: 0.7426     validation accuracy: 77.78%
+Epoch: [8/20]     training loss: 0.0736     training accuracy: 98.37%     validation loss: 0.7487     validation accuracy: 79.17%
+Epoch: [9/20]     training loss: 0.0756     training accuracy: 97.88%     validation loss: 0.9345     validation accuracy: 70.83%
+Epoch: [10/20]     training loss: 0.0489     training accuracy: 99.02%     validation loss: 0.4066     validation accuracy: 87.50%
+Epoch: [11/20]     training loss: 0.0560     training accuracy: 99.35%     validation loss: 0.2897     validation accuracy: 90.28%
+Epoch: [12/20]     training loss: 0.0305     training accuracy: 99.67%     validation loss: 0.2518     validation accuracy: 90.28%
+Epoch: [13/20]     training loss: 0.0601     training accuracy: 99.18%     validation loss: 0.4508     validation accuracy: 83.33%
+Epoch: [14/20]     training loss: 0.0820     training accuracy: 98.86%     validation loss: 0.3870     validation accuracy: 87.50%
+Epoch: [15/20]     training loss: 0.0389     training accuracy: 99.02%     validation loss: 0.3838     validation accuracy: 90.28%
+Epoch: [16/20]     training loss: 0.0725     training accuracy: 99.02%     validation loss: 0.4185     validation accuracy: 87.50%
+Epoch: [17/20]     training loss: 0.0269     training accuracy: 99.84%     validation loss: 0.3038     validation accuracy: 90.28%
+Epoch: [18/20]     training loss: 0.0310     training accuracy: 99.67%     validation loss: 0.3168     validation accuracy: 90.28%
+Epoch: [19/20]     training loss: 0.0379     training accuracy: 98.53%     validation loss: 0.4026     validation accuracy: 88.89%
+Epoch: [20/20]     training loss: 0.0187     training accuracy: 99.84%     validation loss: 0.3465     validation accuracy: 90.28%
+Test accuracy: 94.29%
+Train: ['adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib', 'large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa', 'normal', 'squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa']
+Val: ['adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib', 'large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa', 'normal', 'squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa']
+Test: ['adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib', 'large.cell.carcinoma', 'normal', 'squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa']
+                                                  precision    recall  f1-score   support
+
+      adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib       0.96      0.90      0.93       120
+   large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa       0.89      0.96      0.92        51
+                                          normal       1.00      0.98      0.99        54
+squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa       0.92      0.97      0.94        90
+
+                                        accuracy                           0.94       315
+                                       macro avg       0.94      0.95      0.95       315
+                                    weighted avg       0.94      0.94      0.94       315
+
+roc_auc score:  0.9901586452762924
+
+
+
